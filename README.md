@@ -33,7 +33,7 @@ https://pontooi.github.io/DualDev/
 React 19, TypeScript, Vite, Tailwind CSS, HTML5, CSS3, LocalStorage API, GitHub Actions & GitHub Pages.
 
 ## Repositório
-https://github.com/Pontooi/DualDev
+https://pontooi.github.io/DualDevv4/
 
 ## Entrega
 Enviar o link deste repositório no relatório:
